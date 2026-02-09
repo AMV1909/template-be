@@ -8,6 +8,7 @@ import { env } from "./config/env";
 import { corsOptions } from "./config/cors";
 import { router } from "./routes";
 import { sentryErrorHandler, sentrySetup } from "./middlewares/sentrySetup";
+import "@/config/init";
 import "@/lib/sentry";
 
 const app = new OpenAPIHono();
